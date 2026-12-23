@@ -1,0 +1,12 @@
+Options -Indexes
+
+# Block direct HTTP access to sensitive config, SQL, and CLI script directories
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(config|database|services|scripts)/ - [F,L]
+</IfModule>
+
+<FilesMatch "\.(sql|env|log|ini)$">
+  Order allow,deny
+  Deny from all
+</FilesMatch>

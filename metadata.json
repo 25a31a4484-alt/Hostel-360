@@ -1,0 +1,6 @@
+{
+  "name": "HOSTEL 360",
+  "description": "Centralized multi-hostel management platform connecting 10 independent hostels with permanent unique Student IDs, tracked inter-hostel transfers, complaints, payments, reviews, notifications, and Gemini AI insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
